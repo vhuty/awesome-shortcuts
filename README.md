@@ -14,7 +14,7 @@ Apple Shortcuts is a visual scripting application developed by Apple that enable
 - [Household](#household)
 
 ## Productivity
-- [Open in Apple Maps](https://www.icloud.com/shortcuts/fa61bb439f294853afa7d966abb49bfc) - Opens any Google Maps link (place, pin, route or short link) in Apple Maps from the share sheet ([@steven-panxd](https://github.com/steven-panxd))
+- [Open in Apple Maps](https://www.icloud.com/shortcuts/11f47f8368224687891f5f5f49ffa01f) - Opens any Google Maps link (place, pin, route or short link) in Apple Maps from the share sheet ([@steven-panxd](https://github.com/steven-panxd))
 [[source](https://github.com/steven-panxd/google-apple-maps-converter)]
 - [Start Pomodoro](https://www.icloud.com/shortcuts/18da03dd466641779fa2d3777a62f874) - Pomodoro timer (Apple)
 - [Poly Duo (C1M)](https://www.icloud.com/shortcuts/7029076d5fd04c029ed791e853c0b52e) - ChatGPT answers, Claude checks it: one answer showing where they agree, where they differ and what to check yourself, on your own free accounts via the official Ask ChatGPT and Ask Claude actions ([@vadimchernets](https://github.com/vadimchernets))
