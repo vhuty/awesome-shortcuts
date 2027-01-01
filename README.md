@@ -31,6 +31,8 @@ Apple Shortcuts is a visual scripting application developed by Apple that enable
 ## Photo & Video
 - [Media Mutt](https://routinehub.co/shortcut/3184/) - Download Photos and Videos from Anywhere ([@supermamon](https://github.com/supermamon))
 [[source](https://github.com/supermamon/shortcuts/tree/master/MediaMutt)]
+- [Save to Photos](https://www.icloud.com/shortcuts/7d33aa9a59f34459b5c3a20dd7036b48) - Saves public videos, photos and audio from Instagram, TikTok, YouTube, X, Threads and more from the share sheet. Needs the free Extra Actions app and a key: 7 days free, then paid ([@zzdevi](https://github.com/zzdevi))
+[[website](https://zzdevi.ru/zzdevi-download/en/)]
 
 ## Household
 - [Scan Laundry Symbols](https://www.icloud.com/shortcuts/91e5724648f743e6908ef7f105841004) - Scan laundry symbols with your iPhone ([@alanpegoli](https://www.reddit.com/user/alanpegoli/))
